@@ -1,0 +1,7 @@
+vendor/
+.env
+*.log
+images/*.jpg
+images/*.png
+images/*.jpeg
+images/*.webp

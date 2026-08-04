@@ -1,0 +1,36 @@
+/* ── General ──────────────────────────────────────────────── */
+body {
+  background-color: #f8f9fa;
+}
+
+/* ── Product cards ────────────────────────────────────────── */
+.product-card {
+  transition: transform 0.2s, box-shadow 0.2s;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12) !important;
+}
+
+/* ── Navbar ───────────────────────────────────────────────── */
+.navbar-brand {
+  font-size: 1.4rem;
+}
+
+/* ── Hero ─────────────────────────────────────────────────── */
+.bg-warning.rounded-3 {
+  background: linear-gradient(135deg, #ffc107, #ff9800) !important;
+}
+
+/* ── Cart badge ───────────────────────────────────────────── */
+#cart-count {
+  font-size: 0.75rem;
+}
+
+/* ── Buttons ──────────────────────────────────────────────── */
+.btn-warning {
+  color: #000;
+}

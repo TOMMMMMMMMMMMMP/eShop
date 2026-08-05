@@ -1,36 +1,122 @@
 /* ── General ──────────────────────────────────────────────── */
 body {
   background-color: #f8f9fa;
+  font-family: 'Segoe UI', sans-serif;
 }
 
-/* ── Product cards ────────────────────────────────────────── */
-.product-card {
-  transition: transform 0.2s, box-shadow 0.2s;
-  border-radius: 10px;
-  overflow: hidden;
-}
-
-.product-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 8px 24px rgba(0,0,0,0.12) !important;
-}
+a { text-decoration: none; }
 
 /* ── Navbar ───────────────────────────────────────────────── */
+.navbar {
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
 .navbar-brand {
-  font-size: 1.4rem;
+  font-size: 1.5rem;
+  letter-spacing: 0.5px;
 }
 
 /* ── Hero ─────────────────────────────────────────────────── */
-.bg-warning.rounded-3 {
-  background: linear-gradient(135deg, #ffc107, #ff9800) !important;
+.hero {
+  background: linear-gradient(135deg, #ffc107 0%, #ff9800 100%);
+  border-radius: 16px;
+  padding: 3rem 2rem;
+  margin-bottom: 2rem;
+  text-align: center;
 }
 
-/* ── Cart badge ───────────────────────────────────────────── */
-#cart-count {
-  font-size: 0.75rem;
+.hero h1 { font-size: 2.8rem; font-weight: 800; }
+.hero p   { font-size: 1.2rem; color: rgba(0,0,0,0.6); }
+
+/* ── Product cards ────────────────────────────────────────── */
+.product-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px rgba(0,0,0,0.13);
+}
+
+.product-card .card-img-top {
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover .card-img-top {
+  transform: scale(1.03);
 }
 
 /* ── Buttons ──────────────────────────────────────────────── */
-.btn-warning {
-  color: #000;
+.btn-warning { color: #000; font-weight: 600; }
+.btn-lg      { padding: 0.75rem 2rem; border-radius: 8px; }
+
+/* ── Cart badge ───────────────────────────────────────────── */
+#cart-count {
+  font-size: 0.7rem;
+  min-width: 18px;
+  height: 18px;
+  line-height: 18px;
+  padding: 0 4px;
 }
+
+/* ── Cards ────────────────────────────────────────────────── */
+.card {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+}
+
+.card-body { padding: 1.5rem; }
+
+/* ── Forms ────────────────────────────────────────────────── */
+.form-control, .form-select {
+  border-radius: 8px;
+  border: 1.5px solid #dee2e6;
+  padding: 0.6rem 0.9rem;
+}
+
+.form-control:focus, .form-select:focus {
+  border-color: #ffc107;
+  box-shadow: 0 0 0 3px rgba(255,193,7,0.2);
+}
+
+/* ── Tables ───────────────────────────────────────────────── */
+.table { border-radius: 10px; overflow: hidden; }
+.table thead th { font-weight: 600; letter-spacing: 0.3px; }
+
+/* ── Dashboard ────────────────────────────────────────────── */
+.dashboard-stat {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+}
+
+.dashboard-stat .stat-number {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #ffc107;
+}
+
+/* ── Footer ───────────────────────────────────────────────── */
+footer {
+  margin-top: 4rem;
+  border-top: 1px solid #dee2e6;
+}
+
+/* ── Alerts ───────────────────────────────────────────────── */
+.alert { border-radius: 10px; border: none; }
+
+/* ── Breadcrumb ───────────────────────────────────────────── */
+.breadcrumb { background: transparent; padding: 0; }
+.breadcrumb-item a { color: #ffc107; }
+
+/* ── Order status badges ──────────────────────────────────── */
+.badge.bg-pending   { background: #6c757d; }
+.badge.bg-confirmed { background: #198754; }
+.badge.bg-shipped   { background: #0d6efd; }
